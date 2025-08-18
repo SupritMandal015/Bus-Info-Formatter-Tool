@@ -1,0 +1,6 @@
+202, Rohtak, Delhi, 8:45 AM, 50
+101, Jaipur, Gurgaon, 09:30 AM, ₹65
+55, sonipat, delhi, 18:05, 40
+333, panipat, rohtak, 07:10 AM, ₹70
+INVALID LINE JUST TO DEMO ERROR
+402, Rohtak, Hisar, 10:15 AM, 80
